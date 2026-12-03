@@ -10,7 +10,7 @@ Getting a past customer back costs far less than finding a new one. This workflo
 - Tested end to end with real emails
 - Setup takes about 10 minutes
 
-**[Download the workflow (customer-re-engagement.json)](customer-re-engagement.json)** · [Watch the preview video](assets/preview.mp4)
+**[Download the workflow (customer-re-engagement.json)](customer-re-engagement.json)**
 
 ## The workflow
 
