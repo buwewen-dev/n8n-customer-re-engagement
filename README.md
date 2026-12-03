@@ -1,6 +1,6 @@
 # Customer Re-engagement (free n8n template)
 
-![The Customer Re-engagement running in n8n](assets/preview.gif)
+![The Customer Re-engagement running in n8n](assets/demo.gif)
 
 Wins back past customers who stopped coming. At 30, 60 and 90 days after their last visit, each customer gets one friendly email: a check-in, an invitation back, then an honest "what could we do better". Replies stop the emails and land in your inbox.
 
